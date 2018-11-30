@@ -1,1 +1,3 @@
-Welcome to the v2 wiki!
+规范
+
+所有设计实现，均为中文编程做优化
